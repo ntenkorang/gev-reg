@@ -1,0 +1,15 @@
+# R
+.Rhistory
+.RData
+.Rproj.user
+*.Rproj
+
+# Output files (large — regenerate with simulation.R)
+output/*.rds
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Figures are tracked (small PDFs)
+!figures/*.pdf
